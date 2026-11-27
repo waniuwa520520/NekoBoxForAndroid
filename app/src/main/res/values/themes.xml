@@ -1,23 +1,23 @@
 <resources>
-    <!-- Base application theme. -->
+    <!-- Base application theme. Blob v1: ink primary, paper surfaces, disk FAB. -->
     <style name="Theme.SagerNet" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <item name="actionBarStyle">@style/Widget.MaterialComponents.ActionBar.Solid</item>
         <item name="actionModeCloseDrawable">@drawable/ic_navigation_close</item>
         <item name="colorButtonNormal">?colorAccent</item>
         <item name="android:navigationBarColor">?colorPrimaryDark</item>
-        <item name="colorPrimary">@color/material_pink_500</item>
-        <item name="colorPrimaryDark">@color/material_pink_700</item>
-        <item name="colorAccent">@color/material_pink_accent_200</item>
+        <item name="colorPrimary">@color/blob_ink</item>
+        <item name="colorPrimaryDark">@color/blob_ink</item>
+        <item name="colorAccent">@color/blob_gold_dark</item>
 
-        <item name="colorMaterial100">@color/material_pink_100</item>
-        <item name="colorMaterial300">@color/material_pink_300</item>
+        <item name="colorMaterial100">@color/blob_paper</item>
+        <item name="colorMaterial300">@color/blob_ink</item>
 
         <item name="accentOrTextSecondary">?colorAccent</item>
         <item name="accentOrTextPrimary">?colorAccent</item>
         <item name="primaryOrTextSecondary">?colorPrimary</item>
         <item name="primaryOrTextPrimary">?colorPrimary</item>
 
-        <item name="fabColorBackground">?colorPrimary</item>
+        <item name="fabColorBackground">@color/blob_disk</item>
         <item name="selectedColorPrimary">?colorPrimary</item>
         <item name="actionBarTheme">@style/ThemeOverlay.AppCompat.Dark.ActionBar</item>
         <item name="tabTextColor">#99FFFFFF</item>
@@ -53,19 +53,19 @@
         <item name="actionModeCloseDrawable">@drawable/ic_navigation_close</item>
         <item name="colorButtonNormal">?colorAccent</item>
         <item name="android:navigationBarColor">?colorPrimaryDark</item>
-        <item name="colorPrimary">@color/material_pink_500</item>
-        <item name="colorPrimaryDark">@color/material_pink_700</item>
-        <item name="colorAccent">@color/material_pink_accent_200</item>
+        <item name="colorPrimary">@color/blob_ink</item>
+        <item name="colorPrimaryDark">@color/blob_ink</item>
+        <item name="colorAccent">@color/blob_gold_dark</item>
 
-        <item name="colorMaterial100">@color/material_pink_100</item>
-        <item name="colorMaterial300">@color/material_pink_300</item>
+        <item name="colorMaterial100">@color/blob_paper</item>
+        <item name="colorMaterial300">@color/blob_ink</item>
 
         <item name="accentOrTextSecondary">?colorAccent</item>
         <item name="accentOrTextPrimary">?colorAccent</item>
         <item name="primaryOrTextSecondary">?colorPrimary</item>
         <item name="primaryOrTextPrimary">?colorPrimary</item>
 
-        <item name="fabColorBackground">?colorPrimary</item>
+        <item name="fabColorBackground">@color/blob_disk</item>
         <item name="selectedColorPrimary">?colorPrimary</item>
         <item name="actionBarTheme">@style/ThemeOverlay.AppCompat.Dark.ActionBar</item>
         <item name="tabTextColor">#99FFFFFF</item>
@@ -133,11 +133,11 @@
     </style>
 
     <style name="Theme.SagerNet.Pink_SSR">
-        <item name="colorPrimary">@color/color_pink_ssr</item>
-        <item name="colorPrimaryDark">@color/color_pink_ssr</item>
-        <item name="colorAccent">@color/material_pink_accent_200</item>
-        <item name="colorMaterial100">@color/material_pink_accent_100</item>
-        <item name="colorMaterial300">@color/color_pink_ssr</item>
+        <item name="colorPrimary">@color/blob_ink</item>
+        <item name="colorPrimaryDark">@color/blob_ink</item>
+        <item name="colorAccent">@color/blob_gold_dark</item>
+        <item name="colorMaterial100">@color/blob_paper</item>
+        <item name="colorMaterial300">@color/blob_ink</item>
     </style>
 
     <style name="Theme.SagerNet.Amber">
@@ -414,11 +414,11 @@
     </style>
 
     <style name="Theme.SagerNet.Dialog.Pink_SSR">
-        <item name="colorPrimary">@color/color_pink_ssr</item>
-        <item name="colorPrimaryDark">@color/color_pink_ssr</item>
-        <item name="colorAccent">@color/material_pink_accent_200</item>
-        <item name="colorMaterial100">@color/material_pink_accent_100</item>
-        <item name="colorMaterial300">@color/color_pink_ssr</item>
+        <item name="colorPrimary">@color/blob_ink</item>
+        <item name="colorPrimaryDark">@color/blob_ink</item>
+        <item name="colorAccent">@color/blob_gold_dark</item>
+        <item name="colorMaterial100">@color/blob_paper</item>
+        <item name="colorMaterial300">@color/blob_ink</item>
     </style>
 
     <style name="Theme.SagerNet.Dialog.Teal">

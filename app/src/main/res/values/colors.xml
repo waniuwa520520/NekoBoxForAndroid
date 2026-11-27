@@ -285,6 +285,13 @@
 
     <color name="color_pink_ssr">#fb7299</color>
 
+    <!-- Blob v1: Grok-inspired warm paper / ink / pale gold (original palette, not Grok's assets) -->
+    <color name="blob_ink">#161513</color>
+    <color name="blob_paper">#ECE7DC</color>
+    <color name="blob_disk">#F3EFE6</color>
+    <color name="blob_gold">#E8D7A4</color>
+    <color name="blob_gold_dark">#8A6D2B</color>
+
     <color name="color_ng_black_accent">#9E9E9E</color>
     <color name="color_ng_black_primary">#2B2B2B</color>
 
