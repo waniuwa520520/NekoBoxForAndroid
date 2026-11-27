@@ -1,26 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Blob v1: connecting (dash eyes). No-op animation, see ic_service_idle.xml. -->
 <animated-vector
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:aapt="http://schemas.android.com/aapt"
-    android:drawable="@drawable/ic_service_idle">
-    <target android:name="strike_thru_path">
+    android:drawable="@drawable/ic_blob_busy">
+    <target android:name="blob_body">
         <aapt:attr name="android:animation">
             <objectAnimator
                 android:propertyName="pathData"
                 android:duration="@android:integer/config_mediumAnimTime"
-                android:valueFrom="M 19.73 22 L 21 20.73 L 3.27 3 L 2 4.27 Z"
-                android:valueTo="M 2 4.27 L 3.27 3 L 3.27 3 L 2 4.27 Z"
-                android:valueType="pathType"
-                android:interpolator="@android:interpolator/fast_out_slow_in"/>
-        </aapt:attr>
-    </target>
-    <target android:name="strike_thru_mask">
-        <aapt:attr name="android:animation">
-            <objectAnimator
-                android:propertyName="pathData"
-                android:duration="@android:integer/config_mediumAnimTime"
-                android:valueFrom="M 0 0 L 24 0 L 24 24 L 0 24 L 0 0 Z M 4.54 1.73 L 3.27 3 L 21 20.73 L 22.27 19.46 Z"
-                android:valueTo="M 0 0 L 24 0 L 24 24 L 0 24 L 0 0 Z M 4.54 1.73 L 3.27 3 L 3.27 3 L 4.54 1.73 Z"
+                android:valueFrom="M12,2.4 C16.6,2.4 21.6,7.0 21.6,12.0 C21.6,17.0 16.8,21.6 11.9,21.6 C7.0,21.6 2.4,17.0 2.4,12.0 C2.4,7.0 7.4,2.4 12,2.4 Z"
+                android:valueTo="M12,2.4 C16.6,2.4 21.6,7.0 21.6,12.0 C21.6,17.0 16.8,21.6 11.9,21.6 C7.0,21.6 2.4,17.0 2.4,12.0 C2.4,7.0 7.4,2.4 12,2.4 Z"
                 android:valueType="pathType"
                 android:interpolator="@android:interpolator/fast_out_slow_in"/>
         </aapt:attr>
