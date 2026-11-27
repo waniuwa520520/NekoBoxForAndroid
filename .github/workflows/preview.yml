@@ -71,7 +71,11 @@ jobs:
           KEYSTORE=$RUNNER_TEMP/debug.keystore
           keytool -genkeypair -keystore "$KEYSTORE" -alias androiddebugkey -storepass android -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US" -noprompt
           BUILD_TOOLS=$(ls -d ${ANDROID_HOME}/build-tools/*/ | sort -V | tail -1)
-          for f in app/build/outputs/apk/*/*.apk; do
+          # APKs land in app/build/outputs/apk/<flavor>/<buildType>/ (two levels deep),
+          # so enumerate with find instead of a fixed-depth glob.
+          mapfile -t APKS < <(find app/build/outputs/apk -name '*.apk' -type f | sort)
+          [ ${#APKS[@]} -gt 0 ] || { echo "ERROR: no APKs found under app/build/outputs/apk" >&2; exit 1; }
+          for f in "${APKS[@]}"; do
             "$BUILD_TOOLS/zipalign" -f 4 "$f" "$f.aligned"
             mv "$f.aligned" "$f"
             "$BUILD_TOOLS/apksigner" sign --ks "$KEYSTORE" --ks-pass pass:android --key-pass pass:android --out "${f/-unsigned/}" "$f"
